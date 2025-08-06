@@ -4,6 +4,8 @@
   .section-subtitle {
     max-width: 60%;
   }
+
+  /* banner section */
 }
 
 @media (max-width: 991px) {
@@ -33,5 +35,25 @@
   }
   .header .header-right span {
     padding: 0.2rem 0.5rem;
+  }
+}
+@media (max-width: 767px) {
+  /* general css */
+  body,html{
+    font-size: 8px;
+  }
+  .section-subtitle {
+    max-width: 80%;
+  }
+  
+  /* banner section */
+}
+@media (max-width: 590px) {
+  /* general css */
+   body,html{
+    font-size: 8px;
+  }
+  .section-subtitle {
+    max-width: 100%;
   }
 }
